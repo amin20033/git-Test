@@ -14,3 +14,5 @@ def logout():
 
 def register():
     print("register")
+def daniya():
+    print("Amin")
