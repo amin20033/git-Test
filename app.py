@@ -19,3 +19,6 @@ def signin():
     print("signin")
 def daniya():
     print("Amin")
+
+def main():
+    print("main")
