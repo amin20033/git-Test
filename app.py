@@ -5,3 +5,6 @@ def about():
     print("About the application")
 def contact():
     print("Contact functionality")
+
+def login():
+    print("Login functionality")
