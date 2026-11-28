@@ -17,3 +17,5 @@ def register():
 
 def signin():
     print("signin")
+def daniya():
+    print("Amin")
