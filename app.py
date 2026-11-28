@@ -20,3 +20,5 @@ def signin():
 
 def feature():
     print("feature")
+def daniya():
+    print("Amin")
