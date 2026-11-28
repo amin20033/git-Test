@@ -11,3 +11,6 @@ def login():
 
 def logout():
     print("Logout")
+
+def register():
+    print("register")
