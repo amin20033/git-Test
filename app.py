@@ -17,3 +17,6 @@ def register():
 
 def signin():
     print("signin")
+
+def feature():
+    print("feature")
