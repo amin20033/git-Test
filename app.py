@@ -3,3 +3,5 @@ def home():
 
 def about():
     print("About the application")
+def contact():
+    print("Contact functionality")
