@@ -8,3 +8,6 @@ def contact():
 
 def login():
     print("Login functionality")
+
+def logout():
+    print("Logout")
